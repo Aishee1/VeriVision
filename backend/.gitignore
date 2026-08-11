@@ -5,3 +5,7 @@ __pycache__/
 *.keras
 *.env
 backend/package-lock.json
+uploads/
+dataset_faces/
+dataset_stage1/
+dataset_stage2/
